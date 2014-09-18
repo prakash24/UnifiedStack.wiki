@@ -74,10 +74,22 @@ Not all parameters need to be necessarily be changed by the user. Details of eac
 * Add support for Ceph.
 
 ## Implementation
+The script has been developed in a completely modular fashion. To give a broader view, We have an integrator script which calls the wrapper functions of each module separately and also keeps track of the amount of implementation that has been done. The wrapper functions in turn call the individual components of the particular modules. The configuration parameters are stored in a config file which are parsed and provided as inputs to the individual components.
 
 ### FI/CIMC Module
 
 ### Switch Module
+As per the current design, Switches that are required are 
+1.Nexus 9396 – For connecting the Network node of OpenStack to the compute devices for tenant network purposes.
+2.Catalyst 3750 – Acts as aggregation point for all the nodes connecting them to the WAN.
+The switch configurator script invokes the methods to configure each switch namely the Nexus 9396 and Catalyst 3750. Within the individual methods, a function is used to configure the device by first establishing an interactive SSH session, thereafter sending the IOS commands to the interface of the switch. The commands are read from a text file which is supplied as input. Exception handling of SSH session is done and a retry limit of 3 has been configured if the connection breaks during the execution of commands. 
+### Limitations
+1.Currently, the management IPs to the switches needs to be given manually which is used for connecting to the switch using SSH.
+### Future Enhancements
+1.As of now, the IP addresses to which the SSH sessions need to be established have been provided as a static value within the code which will be moved to the centralized file containing all configuration parameters in the later stage of development. 
+2.The topology will be modified to include a terminal server which will then be used to assign management IPs and connect to all the devices. A configurator file for configuring the terminal server will be included in the wrapper. SSH session will then be established only to the TS and all connections to the switches will then go through it. The text file containing configuration commands will be modified accordingly.
+3.Automation and control of CIMC of the C series servers will be done using the 2960 switch.
+4.Once the TS has a management IP, the solution becomes one touch since the management network for the topology devices would also become remotely configurable.
 
 ### Cobbler Module
 
