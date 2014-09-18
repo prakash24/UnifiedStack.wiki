@@ -10,6 +10,11 @@ Note : the current version is based on RHEL-7.0 . However, this is not coupled t
 
 ## UnifiedStack Support Matrix
 
+* UCS-Servers (B-class and C-class)
+* Cisco Switches ( Both IOS or NX-OS based - tested with 2960,3750 and 9300)
+* Cisco FI modules/CIMC (based upon what is available -- configurable in conf file)
+* RHEL - Openstack (Icehouse) Packstack (OSP5)
+
 ## Deployer's Use-Case
 
 **Current**
@@ -30,6 +35,20 @@ Note : the current version is based on RHEL-7.0 . However, this is not coupled t
 
 
 ## Architecture
+
+UnifiedStack consists following major components/Modules
+
+* a universal UnifiedStack.conf configuration file.
+* FI/CIMC configuration Module. (base module)
+* Switch configuration Module.  (base module)
+* MasterNode Configuration Module. (base module)
+* Openstack/Packstack Configuration Module. (base module)
+* Integrator Module 
+
+**Interaction of the modules**
+The Integrator module reads the configuration file and calls each of the base module with the required parameters. This first completes the hardware setup and once that is complete it configures Packstack. When all configurations are set properly, it runs the packstack to get the Openstack setup up according to the topology defined in the configuration file.
+
+ 
 
 ### Deployment
 **Current Topology**
