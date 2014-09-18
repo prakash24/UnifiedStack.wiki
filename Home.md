@@ -31,7 +31,7 @@ Note : the current version is based on RHEL-7.0 . However, this is not coupled t
 * Installs RHEL(or Other) OS on above UCS-Servers and Configures hostname/networking.Completes Subscriptions (if uses RHEL)  
 * Downloads UnifiedStack
 * Fills the info about his topology on Forms on a UI -> UI writes the UnifiedStackconfiguration file internally. Alternately he directly manually alters the configuration file.
-* Runs UnifiedStack Program. UnifiedStack first configures the management IPs on the hardware, then configures them and then installs Openstack on top of it according to the topology defined. User waits till his Openstack gets ready.
+* Runs UnifiedStack Program. UnifiedStack first configures the management IPs on the hardware, then configures them and installs Openstack on top of it according to the topology defined. User waits till his Openstack gets ready.
 
 
 ## Architecture
