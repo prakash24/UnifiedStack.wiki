@@ -78,6 +78,15 @@ The script has been developed in a completely modular fashion. To give a broader
 
 ### FI/CIMC Module
 
+As per the current design, all the required features in UCSM (UCS manager) has been automated. The code configures server ports, uplinks ports , the required pools such as UUID pool, MAC pool, and IP pool. It cretaes  service profile with no restriction on number of VNICs and VLANs. The service profile creation code pulls the required pools which is created previously. The code clones the service profile and required number of profiles can be created. It then binds the profiles to respective servers and  completes the entire process.The automation script is written in Python and it uses UCS python SDK module.
+The code also automates the required CIMC features for UCS C series servers.
+**Limitation**
+* Currently, the IP pool is not bound to server CIMC IP in B series blades and the RAID configuration is not automated for UCS C series server. The FI has to be initialised manually.
+**Future Enhancements**
+* The FI initialization process will also be automated using a terminal server. The user will just wire the server setup and even the management IPs will be configured through script.
+* The IP pool binding to the CIMC address will also be automated.
+* The RAID configuration will be taken care through scripts.
+
 ### Switch Module
 As per the current design, Switches that are required are 
 1.Nexus 9396 – For connecting the Network node of OpenStack to the compute devices for tenant network purposes.
