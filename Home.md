@@ -60,7 +60,17 @@ This is the current Topology defined in the configuration file and how hardware 
 
 ## Configuration file - UnifiedStack.conf
 
+This is the only single place to provide inputs to the UnifiedStack programs. All the modules in UnifiedStack take input from this configuration file. It contains several logical sections which cover grouped information regarding the Hardware topology,setup, Openstack configuration,passwords. 
+
+Today, this file is manually edited by the user. Later a Self-Service Designer Portal would take inputs from user and write into this configuration file.
+
+Not all parameters need to be necessarily be changed by the user. Details of each parameter in the configuration file is mentioned on a separate page in this wiki.
+
+
 ## Future Enhancements
+
+* Portal to define topology and take user inputs about the system to be installed.
+* Add terminal server support so that initial management IP can be provided as a part of one-touch solution.
 
 ## Implementation
 
