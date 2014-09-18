@@ -103,7 +103,7 @@ The switch configurator script invokes the methods to configure each switch name
 
 ### Equipments Used
 
-* UCS C-class Server - 4 Nos / Alternately can use B-Class as well.
+* UCS C-series Server - 4 Nos / Alternately can use B-series as well.
 * Cisco 2960 Switch
 * Cisco 3750 Switch
 * Cisco 9300 Switch
