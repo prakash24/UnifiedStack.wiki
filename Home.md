@@ -83,9 +83,13 @@ As per the current design, Switches that are required are
 1.Nexus 9396 – For connecting the Network node of OpenStack to the compute devices for tenant network purposes.
 2.Catalyst 3750 – Acts as aggregation point for all the nodes connecting them to the WAN.
 The switch configurator script invokes the methods to configure each switch namely the Nexus 9396 and Catalyst 3750. Within the individual methods, a function is used to configure the device by first establishing an interactive SSH session, thereafter sending the IOS commands to the interface of the switch. The commands are read from a text file which is supplied as input. Exception handling of SSH session is done and a retry limit of 3 has been configured if the connection breaks during the execution of commands. 
-### Limitations
+
+**Limitations**
+
 * Currently, the management IPs to the switches needs to be given manually which is used for connecting to the switch using SSH.
-### Future Enhancements
+
+**Future Enhancements**
+
 * As of now, the IP addresses to which the SSH sessions need to be established have been provided as a static value within the code which will be moved to the centralized file containing all configuration parameters in the later stage of development. 
 * The topology will be modified to include a terminal server which will then be used to assign management IPs and connect to all the devices. A configurator file for configuring the terminal server will be included in the wrapper. SSH session will then be established only to the TS and all connections to the switches will then go through it. The text file containing configuration commands will be modified accordingly.
 * Automation and control of CIMC of the C series servers will be done using the 2960 switch.
