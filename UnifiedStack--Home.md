@@ -11,7 +11,7 @@ Currently, a configuration file contains the topology related information and ma
 
 ## Architecture
 
-![UnifiedStack Topology - Current](https://docs.google.com/file/d/0B_RM9PVVuJgmdW1lNUpzU0RSNmM)
+![Current Topology Diagram](https://www.dropbox.com/s/v8pzwdzup705rnj/unifiedstack_topology%5B1%5D%20copy.jpg?dl=0)
 
 ## Configuration file - UnifiedStack.conf
 
