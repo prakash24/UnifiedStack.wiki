@@ -12,7 +12,7 @@ Note : the current version is based on RHEL-7.0 . However, this is not coupled t
 
 * UCS-Servers (B-class and C-class)
 * Cisco Switches ( Both IOS or NX-OS based - tested with 2960,3750 and 9300)
-* Cisco FI modules/CIMC (based upon what is available -- configurable in conf file)
+* Server Management via Cisco UCSM-FI modules or CIMC based upon what is available.This is  configurable in conf file.
 * RHEL - Openstack (Icehouse) Packstack (OSP5)
 
 ## Deployer's Use-Case
@@ -71,6 +71,7 @@ Not all parameters need to be necessarily be changed by the user. Details of eac
 
 * Portal to define topology and take user inputs about the system to be installed.
 * Add terminal server support so that initial management IP can be provided as a part of one-touch solution.
+* Add support for Ceph.
 
 ## Implementation
 
@@ -86,4 +87,13 @@ Not all parameters need to be necessarily be changed by the user. Details of eac
 
 ### Equipments Used
 
+* UCS C-class Server - 4 Nos / Alternately can use B-Class as well.
+* Cisco 2960 Switch
+* Cisco 3750 Switch
+* Cisco 9300 Switch
+
 ## Limitations
+
+* In the initial version only RedHat openstack - Packstack is supported.
+* On UCS C-class server - the RAID configuration needs to be manual for now. (if required)
+* Ceph is still not integrated.
