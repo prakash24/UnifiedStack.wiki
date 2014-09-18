@@ -20,10 +20,10 @@ Note : the current version is based on RHEL-7.0 . However, this is not coupled t
 **Current**
 * Deployer (User) configures wiring on the hardware.
 * Provides Management IP on the UCS, Switches, FI.
-* Installs RHEL OS on one the UCS servers and Configures hostname/networking, Subscribes machine to RedHat.
+* Installs RHEL OS on one the UCS servers(build server) and Configures hostname/networking, Subscribes machine to RedHat.
 * Downloads UnifiedStack
 * Configures the UnifiedStack Configuration file manually - Describes the topology in the file (detailed list of params in the Config Section)
-* Runs UnifiedStack Program. UnifiedStack configures Hardware and Openstack on top of it. User waits till his Openstack Setup gets up. :+1: 
+* Runs UnifiedStack Program. UnifiedStack configures Hardware installs Operating System and Openstack on top of it. User waits till his Openstack Setup gets up. :+1: 
 
 **Future**
 * Deployer (User) configures wiring on the hardware.
@@ -106,11 +106,14 @@ The switch configurator script invokes the methods to configure each switch name
 * Automation and control of CIMC of the C series servers will be done using the 2960 switch.
 * Once the TS has a management IP, the solution becomes one touch since the management network for the topology devices would also become remotely configurable.
 
-### Cobbler Module
+### Masternode Module
+MasterNode Module is the build server which will act as cobbler node. This module installs the cobbler and then configures it. Under the configuration is sets and configures the PXE. It also makes a system entry in cobbler corresponding to each physical machine. This performs automated install of operating system on all the nodes.
 
 ### Packstack Module
+Under the packstack module, the program downloads the openstack-packstack utility on the build-server. It then generates the answers file and sets the values in the answers file accordingly. The utility then runs the packstack for the installation of Openstack as specified in the UnifiedStack.conf
 
 ### Integrator Module
+This module reads the configuration file (UnifiedStack.conf) and then calls each of the base module listed above in correct sequence to initialise and configure hardware and then install OS on top of the configured hardware. And once all this is done it installs packstack and configures the packstack build-node. Once the answers file of the packstack is configured it runs the packstack utility to install Openstack.
 
 ### Equipments Used
 
