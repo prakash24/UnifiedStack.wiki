@@ -8,6 +8,8 @@ Currently, a configuration file contains the topology related information and ma
 
 Note : the current version is based on RHEL-7.0 . However, this is not coupled tightly and later Distros of choice could be used easily with slight modifications.
 
+## UnifiedStack Support Matrix
+
 ## Deployer's Use-Case
 
 **Current**
@@ -28,6 +30,10 @@ Note : the current version is based on RHEL-7.0 . However, this is not coupled t
 
 
 ## Architecture
+
+### Deployment
+**Current Topology**
+This is the current Topology defined in the configuration file and how hardware is wired in the lab. This topology can be changed as required -- also the changes should be represented accordingly in the configuration file.
 
 ![Current Topology Diagram](http://i.imgur.com/7j8vYdH.jpg?1)
 
