@@ -45,8 +45,10 @@ Note : the current version is based on RHEL-7.0 . However, this is not coupled t
 * Openstack/Packstack Configuration Module. (base module)
 * Integrator Module 
 
-**Interaction of the modules : **
-The Integrator module reads the configuration file and calls each of the base module with the required parameters. This first completes the hardware setup and once that is complete it configures Packstack. When all configurations are set properly, it runs the packstack to get the Openstack setup up according to the topology defined in the configuration file.
+**Interaction of the modules**
+: The Integrator module reads the configuration file and calls each of the base module with the required parameters. This first completes the hardware setup and once that is complete it configures Packstack. When all configurations are set properly, it runs the packstack to get the Openstack setup up according to the topology defined in the configuration file.
+
+![Modules Integration](http://i.imgur.com/pmo4nYh.jpg)
 
  
 
