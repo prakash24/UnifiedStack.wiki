@@ -6,7 +6,25 @@ UnifiedStack is a one-touch Solution created for easy automated deployment of Op
 
 Currently, a configuration file contains the topology related information and machine details. The program reads this configuration file as input and installs the complete hardware and software on top of the hardware as specified. This configuration-file also supports a few advanced level configuration, however has default values configured for them. So these would be needed to be changed only if user only if he wants a advanced setup. In future this configuration file will also be populated via a self-service portal making it even easier of the user to redesign his topology.
 
+Note : the current version is based on RHEL-7.0 . However, this is not coupled tightly and later Distros of choice could be used easily with slight modifications.
+
 ## Deployer's Use-Case
+
+**Current**
+* Deployer (User) configures wiring on the hardware.
+* Provides Management IP on the UCS, Switches, FI.
+* Installs RHEL OS on one the UCS servers and Configures hostname/networking, Subscribes machine to RedHat.
+* Downloads UnifiedStack
+* Configures the UnifiedStack Configuration file manually - Describes the topology in the file (detailed list of params in the Config Section)
+* Runs UnifiedStack Program. UnifiedStack configures Hardware and Openstack on top of it. User waits till his Openstack Setup gets up. :+1: 
+
+**Future**
+* Deployer (User) configures wiring on the hardware.
+* Provides Management IP to **one** UCS-Server and **one terminal Server**
+* Installs RHEL(or Other) OS on above UCS-Servers and Configures hostname/networking.Completes Subscriptions (if uses RHEL)  
+* Downloads UnifiedStack
+* Fills the info about his topology on Forms on a UI -> UI writes the UnifiedStackconfiguration file internally. Alternately he directly manually alters the configuration file.
+* Runs UnifiedStack Program. UnifiedStack first configures the management IPs on the hardware, then configures them and then installs Openstack on top of it according to the topology defined. User waits till his Openstack gets ready.
 
 
 ## Architecture
