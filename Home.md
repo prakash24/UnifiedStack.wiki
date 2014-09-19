@@ -2,17 +2,17 @@
 
 ## Description
 
-UnifiedStack is a one-touch Solution created for easy automated deployment of OpenStack over Cisco Hardware [Topology consisting of UCS (B-Class, C-Class),FI, Nexus and Catalyst Switches]. The aim is deliver a solution keeping in mind that the customer is new to Cisco hardware. This solution would help customer to get a Openstack Setup with minimum effort - Both for configuring Hardware and Openstack.
+UnifiedStack is a one-touch Solution created for easy automated deployment of OpenStack over Cisco Hardware [Topology consisting of UCS (B-Class, C-Class),FI, Nexus and Catalyst Switches]. The aim is to deliver a solution keeping in mind that the customer is new to Cisco hardware. This solution would not only help the customer to install an Openstack Setup with minimum effort but also to configure the hardware.
 
-Currently, a configuration file contains the topology related information and machine details. The program reads this configuration file as input and installs the complete hardware and software on top of the hardware as specified. This configuration-file also supports a few advanced level configuration, however has default values configured for them. So these would be needed to be changed only if user only if he wants a advanced setup. In future this configuration file will also be populated via a self-service portal making it even easier of the user to redesign his topology.
+Currently, the configuration file contains the topology related information and machine details. The program reads this file as input and installs the complete hardware and software components on top of the hardware as specified. This file also supports a few advanced level configurations for which, default values would be assigned. The user would change these settings only if he wants an advanced setup. Going forward, this configuration file will also be populated via a self-service portal making it even easier for the user to redesign his topology.
 
-Note : the current version is based on RHEL-7.0 . However, this is not coupled tightly and later Distros of choice could be used easily with slight modifications.
+Note : the current version is based on RHEL-7.0 . However, other distros of choice could be easily integrated since the code is not tightly coupled with the Operating System.
 
 ## UnifiedStack Support Matrix
 
 * UCS-Servers (B-class and C-class)
 * Cisco Switches ( Both IOS or NX-OS based - tested with 2960,3750 and 9300)
-* Server Management via Cisco UCSM-FI modules or CIMC based upon what is available.This is  configurable in conf file.
+* Server Management via Cisco UCSM-FI modules or CIMC based upon what is available.This is configurable in .conf file.
 * RHEL - Openstack (Icehouse) Packstack (OSP5)
 
 ## Deployer's Use-Case
@@ -48,7 +48,7 @@ Note : the current version is based on RHEL-7.0 . However, this is not coupled t
 * Integrator Module 
 
 **Interaction of the modules**
-: The Integrator module reads the configuration file and calls each of the base module with the required parameters. This first completes the hardware setup and once that is complete it configures Packstack. When all configurations are set properly, it runs the packstack to get the Openstack setup up according to the topology defined in the configuration file.
+: The Integrator module reads the configuration file and calls each of the base modules with the required parameters. The hardware setup is configured before the Packstack configuration is triggered. When all configurations are set properly, it runs the packstack to get the Openstack setup up according to the topology defined in the configuration file.
 
 ![Modules Integration](http://i.imgur.com/pmo4nYh.jpg)
 
@@ -56,7 +56,7 @@ Note : the current version is based on RHEL-7.0 . However, this is not coupled t
 
 ### Deployment
 **Current Topology**
-This is the current Topology defined in the configuration file and how hardware is wired in the lab. This topology can be changed as required -- also the changes should be represented accordingly in the configuration file.
+This defines the current Topology defined in the configuration file and how hardware is wired in the lab. This topology can be changed as required provided the changes are represented accordingly in the configuration file.
 
 ![Current Topology Diagram](http://i.imgur.com/7j8vYdH.jpg?1)
 
@@ -66,7 +66,7 @@ This is the only single place to provide inputs to the UnifiedStack programs. Al
 
 Today, this file is manually edited by the user. Later a Self-Service Designer Portal would take inputs from user and write into this configuration file.
 
-Not all parameters need to be necessarily be changed by the user. Details of each parameter in the configuration file is mentioned on a separate page in this wiki.
+Not all parameters need to be necessarily changed by the user. Details of each parameter in the configuration file is mentioned on a separate page in this wiki.
 
 
 ## Future Enhancements
