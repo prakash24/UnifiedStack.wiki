@@ -126,6 +126,7 @@ This module reads the configuration file (UnifiedStack.conf) and then calls each
 
 ## Limitations
 
+* Initialisation of hardware needs to be manual for now. Later shifted to Terminal server.
 * In the initial version only RedHat openstack - Packstack is supported.
 * On UCS C-class server - the RAID configuration needs to be manual for now. (if required)
 * Ceph is still not integrated.
