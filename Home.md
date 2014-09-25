@@ -32,7 +32,7 @@ Note : the current version is based on RHEL-7.0 . However, other distros of choi
 
 ## Deployer's Use-Case
 
-![Current UseCase](http://i.imgur.com/dkVSey6.jpg)
+![Current UseCase](http://i.imgur.com/So0grRI.jpg)
 **Current**
 * Deployer (User) configures wiring on the hardware.
 * Provides Management IP on the UCS, Switches, FI.
@@ -41,7 +41,7 @@ Note : the current version is based on RHEL-7.0 . However, other distros of choi
 * Configures the UnifiedStack Configuration file manually - Describes the topology in the file (detailed list of params in the Config Section)
 * Runs UnifiedStack. UnifiedStack configures Hardware installs Operating System and Openstack on top of it. User waits till his Openstack Setup gets up. :+1: 
 
-![Future Usecase](http://i.imgur.com/OQlWret.jpg)
+![Future Usecase](http://i.imgur.com/4yB4pJ2.jpg)
 **Future**
 * Deployer (User) configures wiring on the hardware.
 * Provides Management IP to **one** UCS-Server and **one terminal Server**
