@@ -17,7 +17,7 @@
 
 ## Description
 
-UnifiedStack is a one-touch Solution created for easy automated deployment of OpenStack over Cisco Hardware [Topology consisting of UCS (B-Class, C-Class),FI, Nexus and Catalyst Switches]. The aim is to deliver a solution keeping in mind that the customer is new to Cisco hardware. This solution would not only help the customer to install an Openstack Setup with minimum effort but also to configure the hardware.
+UnifiedStack is a one-touch Solution being prototyped here. UnifiedStack aims for easy automated deployment of OpenStack over Cisco Hardware [Topology consisting of UCS (B-Class, C-Class),FI, Nexus and Catalyst Switches]. The aim is to deliver a solution keeping in mind that the customer is new to Cisco hardware. This solution would not only help the customer to install an Openstack Setup with minimum effort but also to configure the hardware.
 
 Currently, the configuration file contains the topology related information and machine details. The program reads this file as input and installs the complete hardware and software components on top of the hardware as specified. This file also supports a few advanced level configurations for which, default values would be assigned. The user would change these settings only if he wants an advanced setup. Going forward, this configuration file will also be populated via a self-service portal making it even easier for the user to redesign his topology.
 
@@ -37,18 +37,18 @@ Note : the current version is based on RHEL-7.0 . However, other distros of choi
 * Deployer (User) configures wiring on the hardware.
 * Provides Management IP on the UCS, Switches, FI.
 * Installs RHEL OS on one the UCS servers(build server) and Configures hostname/networking, Subscribes machine to RedHat.
-* Downloads UnifiedStack
+* Downloads UnifiedStack.
 * Configures the UnifiedStack Configuration file manually - Describes the topology in the file (detailed list of params in the Config Section)
-* Runs UnifiedStack Program. UnifiedStack configures Hardware installs Operating System and Openstack on top of it. User waits till his Openstack Setup gets up. :+1: 
+* Runs UnifiedStack. UnifiedStack configures Hardware installs Operating System and Openstack on top of it. User waits till his Openstack Setup gets up. :+1: 
 
 ![Future Usecase](http://i.imgur.com/OQlWret.jpg)
 **Future**
 * Deployer (User) configures wiring on the hardware.
 * Provides Management IP to **one** UCS-Server and **one terminal Server**
 * Installs RHEL(or Other) OS on above UCS-Servers and Configures hostname/networking.Completes Subscriptions (if uses RHEL)  
-* Downloads UnifiedStack
+* Downloads UnifiedStack.
 * Fills the info about his topology on Forms on a UI -> UI writes the UnifiedStackconfiguration file internally. Alternately he directly manually alters the configuration file.
-* Runs UnifiedStack Program. UnifiedStack first configures the management IPs on the hardware, then configures them and installs Openstack on top of it according to the topology defined. User waits till his Openstack gets ready.
+* Runs UnifiedStack. UnifiedStack first configures the management IPs on the hardware, then configures them and installs Openstack on top of it according to the topology defined. User waits till his Openstack gets ready.
 
 
 ## Architecture
@@ -59,7 +59,7 @@ Note : the current version is based on RHEL-7.0 . However, other distros of choi
 * FI/CIMC configuration Module. (base module)
 * Switch configuration Module.  (base module)
 * MasterNode Configuration Module. (base module)
-* Openstack/Packstack Configuration Module. (base module)
+* Openstack-Packstack Configuration Module. (base module)
 * Integrator Module 
 
 **Interaction of the modules**
