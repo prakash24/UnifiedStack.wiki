@@ -32,17 +32,8 @@ Note : the current version is based on RHEL-7.0 . However, other distros of choi
 
 ## Deployer's Use-Case
 
-![Current UseCase](http://i.imgur.com/So0grRI.jpg)
-**Current**
-* Deployer (User) configures wiring on the hardware.
-* Provides Management IP on the UCS, Switches, FI.
-* Installs RHEL OS on one the UCS servers(build server) and Configures hostname/networking, Subscribes machine to RedHat.
-* Downloads UnifiedStack.
-* Configures the UnifiedStack Configuration file manually - Describes the topology in the file (detailed list of params in the Config Section)
-* Runs UnifiedStack. UnifiedStack configures Hardware installs Operating System and Openstack on top of it. User waits till his Openstack Setup gets up. :+1: 
-
 ![Future Usecase](http://i.imgur.com/4yB4pJ2.jpg)
-**Future**
+
 * Deployer (User) configures wiring on the hardware.
 * Provides Management IP to **one** UCS-Server and **one terminal Server**
 * Installs RHEL(or Other) OS on above UCS-Servers and Configures hostname/networking.Completes Subscriptions (if uses RHEL)  
@@ -55,6 +46,7 @@ Note : the current version is based on RHEL-7.0 . However, other distros of choi
 
 **UnifiedStack components/Modules**
 
+* A UI based front-end built using Angular JS and bootstrap.
 * a universal UnifiedStack.conf configuration file.
 * FI/CIMC configuration Module. (base module)
 * Switch configuration Module.  (base module)
@@ -141,7 +133,6 @@ This module reads the configuration file (UnifiedStack.conf) and then calls each
 
 ## Limitations
 
-* Initialisation of hardware needs to be manual for now. Later shifted to Terminal server.
 * In the initial version only RedHat openstack - Packstack is supported.
 * On UCS C-class server - the RAID configuration needs to be manual for now. (if required)
 * Ceph is still not integrated.
