@@ -57,7 +57,7 @@ Note : the current version is based on RHEL-7.0 . However, other distros of choi
 **Interaction of the modules**
 : The Integrator module reads the configuration file and calls each of the base modules with the required parameters. The hardware setup is configured before the Packstack configuration is triggered. When all configurations are set properly, it runs the packstack to get the Openstack setup up according to the topology defined in the configuration file.
 
-![Modules Integration](http://i.imgur.com/pmo4nYh.jpg)
+![Modules Integration](http://i.imgur.com/AlpQDW0.jpg?1)
 
  
 
