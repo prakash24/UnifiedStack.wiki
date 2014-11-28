@@ -22,3 +22,5 @@ The modules automates the following features in UCSM
 The FI module is written using the UCSM Python SDK (0.8.2) bindings. The entire module is designed in a complete modular fashion. There are different classes for each and every properties and all these classes are called in a final wrapper module. The script requires to login to FI and for that a simple base module is created. In each and every class, the base module is inherited which provides login to the FI. The code is written in such a way that even if the code is run multiple times it provides the same configuration. Even if the system is pre configured and the user re runs the code, it doesn't affect the previous configuration.
 
 Below diagram shows the interaction of the classes.
+
+(http://http://imgur.com/6BHvK1j)
