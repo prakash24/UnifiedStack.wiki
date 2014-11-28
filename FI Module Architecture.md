@@ -34,4 +34,8 @@ The code is tested on following deployment
 * UCS-C 220M3 - FI based solution
 * UCS-C 240M3 - FI based solution
 
+## **Limitations**
+
+Currently, the solution is not supporting storage configuration in UCSM. Since the deployments we have tested used only local storage, storage related propeties are not automated. This is a task which would be attended in future.
+
 
