@@ -23,4 +23,4 @@ The FI module is written using the UCSM Python SDK (0.8.2) bindings. The entire 
 
 Below diagram shows the interaction of the classes.
 
-![Modules Integration] (http://i.imgur.com/6BHvK1j.jpg?1)
+![Modules Integration] (http://i.imgur.com/gkyiLPa.jpg?1)
