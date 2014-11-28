@@ -1,0 +1,1 @@
+UnfifidStack aims to automate all the features of UCSM which are used to setup a cloud environment
