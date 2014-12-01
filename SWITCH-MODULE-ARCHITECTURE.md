@@ -15,7 +15,7 @@ The automation script has been written in python, primarily using the Paramiko l
 
 ## **Tested Environment**
 
-* Cisco Catalyst 375.0
+* Cisco Catalyst 3750.
 * Cisco Nexus 9396.
 * A hybrid environment containing both Cat-3750 and N-9396.    
 
