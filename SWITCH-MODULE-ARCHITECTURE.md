@@ -15,6 +15,12 @@ The automation script has been written in python, primarily using the Paramiko l
 
 ## **Tested Environment**
 
-* Cisco Catalyst 3750
-* Cisco Nexus 9396
-* A hybrid environment containing both Cat-3750 and N-9396
+* Cisco Catalyst 375.0
+* Cisco Nexus 9396.
+* A hybrid environment containing both Cat-3750 and N-9396.    
+
+## **Future Enhancements**   
+
+* Support of more devices such as Nexus 5K, 7K etc.   
+* Support of more features such as VRFs, Filtering etc.
+* Configuration of devices using NCS (YANG modelling + NETCONF).
