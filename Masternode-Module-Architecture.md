@@ -10,4 +10,5 @@ This module addresses the following properties
 * **Installation of Lifecycle management systems**: Installs Cobbler or Foreman as per the inputs taken from user.
 * **Creating installation media**: It keeps images of the operating systems which is to be installed.
 * **Creating Profiles and Systems**: It creates a profile and systems for PXE booting. It binds MAC addresses and provide them OS at the time of PXE booting.
-* **Initiate PXE booting**: As soon as it gets a DHCP discover message and 
+* **Initiate PXE booting**: As soon as it gets a DHCP discover message, it acknowledges it and provide OS image.
+* **Post Installation configuration**: It configures basic properties like IP address configuration, nameserver configuration, etc
