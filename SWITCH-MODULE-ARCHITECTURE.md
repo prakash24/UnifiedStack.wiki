@@ -13,7 +13,7 @@ Following features of a switch are automated :
 ## **Detailed Architecture**
 The automation script has been written in python, primarily using the Paramiko library to SSH into the device and deploy configuration. With this, the user need not have the detailed knowledge of the network devices. The hardware platform of the device has been abstracted from the user. The details of the network, fed into the GUI of the solution, are transferred into a database managed by the script. Those entries are then fetched from the database and parsed to generate the values. The config generator file reads those values and generates a text file which contains the CLI commands pertaining to the required features and topology. The configurator then performs and SSH operation into the device and sends those commands to it. It has been represented diagrammatically below: 
 
-http://i.imgur.com/VLVFdPg.jpg?1  
+![Modules Integration] (http://i.imgur.com/VLVFdPg.jpg?1)    
 
 ## **Tested Environment**
 
