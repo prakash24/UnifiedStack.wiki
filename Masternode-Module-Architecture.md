@@ -13,9 +13,5 @@ This module addresses the following properties
 * **Initiate PXE booting**: As soon as it gets a DHCP discover message, it acknowledges it and provide OS image.
 * **Post Installation configuration**: It configures basic properties like IP address configuration, nameserver configuration, etc.
 
-## **Detailed Architecture**
 
-This module is written in Python. It is using python bindings for cobbler and foreman. 
-
-1. **Cobbler**
 
